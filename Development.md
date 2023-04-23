@@ -33,3 +33,10 @@ define("db_user", "<User>");
 define("db_password", "<Password>");
 define("db_database", "<Database>");
 ```
+
+# File Storage
+
+## The file storage location is defined in the config in the following format:
+```php
+define("storage_dir", "<Path>");
+```
