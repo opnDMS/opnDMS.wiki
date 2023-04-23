@@ -22,3 +22,14 @@ It is not stored in a variable, but directly in a defined constant, like this:
 ```php
 define("login_password", "<Password>");
 ```
+
+# Database
+
+## Credentials
+The Database Connection Credentials are stored in the File `/config.php` in the following format:
+```php
+define("db_host", "<Host>");
+define("db_user", "<User>");
+define("db_password", "<Password>");
+define("db_database", "<Database>");
+```
